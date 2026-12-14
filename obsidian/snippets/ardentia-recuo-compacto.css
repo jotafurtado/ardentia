@@ -1,0 +1,8 @@
+/* Ardentia: recuo compacto no explorador de arquivos e nas demais árvores da barra lateral.
+   Cada nível passa de 22 px para 12 px, e o nome do arquivo ganha a largura que sobra.
+   Funciona com qualquer tema. O explorador calcula o recuo ao ser montado: depois de ativar
+   ou desativar em Configurações, Aparência, Fragmentos CSS, recarregue o Obsidian. */
+body {
+  --nav-item-children-margin-start: 7px;
+  --nav-item-children-padding-start: 4px;
+}

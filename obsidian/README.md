@@ -9,7 +9,7 @@ Reference for the Obsidian port. For the overview, screenshots and install steps
 | Path | What it is |
 | --- | --- |
 | `theme.css` | The theme. Thirteen sections, from palette to glow, with a Style Settings block at the top |
-| `snippets/` | Optional CSS snippets: glow off, glow doubled and the embedded fonts |
+| `snippets/` | Optional CSS snippets: glow off, glow doubled, compact indent and the embedded fonts |
 | `screenshots/` | Images used by the README and by the community directory |
 | `demo-en/`, `demo/` | Demo vaults with one note per design board, in English and in Portuguese |
 | `scripts/` | The script that rebuilds the font snippet |

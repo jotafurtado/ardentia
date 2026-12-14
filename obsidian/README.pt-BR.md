@@ -9,7 +9,7 @@ Referência da versão para o Obsidian. A visão geral, as capturas e a instala�
 | Caminho | O que é |
 | --- | --- |
 | `theme.css` | O tema. Treze seções, da paleta ao brilho, com o bloco do Style Settings no topo |
-| `snippets/` | Snippets CSS opcionais: sem brilho, brilho dobrado e as fontes embutidas |
+| `snippets/` | Snippets CSS opcionais: sem brilho, brilho dobrado, recuo compacto e as fontes embutidas |
 | `screenshots/` | Imagens usadas pelo README e pelo diretório da comunidade |
 | `demo/`, `demo-en/` | Cofres de demonstração com uma nota para cada quadro do design, em português e em inglês |
 | `scripts/` | O script que gera o snippet de fontes |

@@ -109,6 +109,12 @@ Besides `- [ ]` and `- [x]`, the theme draws five more states:
 
 A theme cannot add buttons. The companion plugin [Ardentia Largura](https://github.com/jotafurtado/ardentia-width) adds two: one in the note header that stretches the whole note to the width of the pane, and one above each table that stretches only that table. It works with any theme.
 
+### File explorer
+
+The [`ardentia-recuo-compacto`](obsidian/snippets/ardentia-recuo-compacto.css) snippet cuts the indent of each folder level from 22 px to 12 px. In a deep tree, file names stop being cut off so early. After enabling it, reload Obsidian: the explorer works out the indent when it is built.
+
+The companion plugin [Ardentia Explorador](https://github.com/jotafurtado/ardentia-explorer) cleans up the names on display without renaming anything: the leading date moves to a capsule on the right, the part that repeats a parent folder's name is dropped and the index note reads as Index. It works with any theme.
+
 ### More
 
 Variables, measurements, the demo vault and implementation notes are in [`obsidian/README.md`](obsidian/README.md).

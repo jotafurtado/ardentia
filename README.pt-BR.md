@@ -109,6 +109,12 @@ Além de `- [ ]` e `- [x]`, o tema desenha mais cinco estados:
 
 Tema não cria botão. O plugin [Ardentia Largura](https://github.com/jotafurtado/ardentia-width) cria dois: um no cabeçalho da nota, que estica a nota inteira até a largura do painel, e um acima de cada tabela, que estica só aquela tabela. Funciona com qualquer tema.
 
+### Explorador de arquivos
+
+O snippet [`ardentia-recuo-compacto`](obsidian/snippets/ardentia-recuo-compacto.css) reduz o recuo de cada nível de pasta de 22 px para 12 px. Em árvore funda, o nome do arquivo deixa de ser cortado tão cedo. Depois de ativar, recarregue o Obsidian: o explorador calcula o recuo ao ser montado.
+
+O plugin [Ardentia Explorador](https://github.com/jotafurtado/ardentia-explorer) limpa o nome exibido sem renomear nada: a data do início do nome vai para uma cápsula à direita, o trecho que repete o nome de uma pasta acima some e a nota-índice aparece como Índice. Funciona com qualquer tema.
+
 ### Mais
 
 Variáveis, medidas, o cofre de demonstração e as notas de implementação estão em [`obsidian/README.pt-BR.md`](obsidian/README.pt-BR.md).
