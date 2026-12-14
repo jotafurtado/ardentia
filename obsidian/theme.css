@@ -1087,7 +1087,7 @@ body:not(.ardentia-continuo) .workspace-leaf-resize-handle.is-active {
   color: var(--ardentia-acento);
 }
 
-/* Barra de status: cápsula flutuante no canto */
+/* Barra de status: cápsula flutuante */
 body:not(.ardentia-continuo) .status-bar {
   inset-inline-end: 18px;
   bottom: 18px;
@@ -1099,6 +1099,25 @@ body:not(.ardentia-continuo) .status-bar {
   align-items: center;
   border-width: 1px;
   box-shadow: var(--ardentia-sombra-capsula);
+}
+
+/* Onde o navegador ancora, a cápsula sai do canto e centra na base da área das notas */
+body:not(.ardentia-continuo) .workspace-split.mod-root {
+  anchor-name: --ardentia-notas;
+}
+
+@supports (position-anchor: --ardentia-notas) {
+  body:not(.ardentia-continuo) .status-bar {
+    position-anchor: --ardentia-notas;
+    inset-inline-end: auto;
+    left: anchor(center, 50%);
+    translate: -50% 0;
+  }
+}
+
+/* O Sync sem configurar não é erro de quem não usa o Sync */
+.status-bar-item.plugin-sync[aria-label="Uninitialized"] {
+  display: none;
 }
 
 .status-bar-item {
@@ -1142,8 +1161,8 @@ body:not(.ardentia-continuo) .status-bar {
 }
 
 /* O último item fica em ardentia */
-.status-bar-item:nth-last-child(1 of :not(:empty)),
-.status-bar-item:nth-last-child(1 of :not(:empty)) .status-bar-item-segment:last-child {
+.status-bar-item:nth-last-child(1 of :not(:empty, .plugin-sync[aria-label="Uninitialized"])),
+.status-bar-item:nth-last-child(1 of :not(:empty, .plugin-sync[aria-label="Uninitialized"])) .status-bar-item-segment:last-child {
   color: var(--ardentia-acento);
 }
 
@@ -1544,6 +1563,16 @@ body:not(.ardentia-continuo) .mod-left-split > .workspace-tabs:last-child > .wor
 
 .workspace-drawer-vault-actions .clickable-icon {
   --icon-size: 16px;
+}
+
+/* Plugin Calendar: o painel termina no último dia do mês, sem a sobra de baixo
+   e sem a semana que só tem dias do mês seguinte */
+.workspace-leaf-content[data-type="calendar"] > .view-content {
+  padding-bottom: var(--size-4-3);
+}
+
+.workspace-leaf-content[data-type="calendar"] tbody tr:not(:has(.day:not(.adjacent-month))) {
+  display: none;
 }
 
 /* ==========================================================================
