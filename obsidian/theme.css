@@ -1356,9 +1356,9 @@ body {
 .tree-item-children .tree-item-children .tree-item-children .tree-item-children .tree-item-children .tree-item-children .tree-item-children .tree-item-self { --ardentia-nivel: 7; }
 .tree-item-children .tree-item-children .tree-item-children .tree-item-children .tree-item-children .tree-item-children .tree-item-children .tree-item-children .tree-item-self { --ardentia-nivel: 8; }
 
-/* Arquivos dentro de pastas encostam na guia, a 10 px */
-.tree-item-children .nav-file-title[style*="margin-inline-start"] > .tree-item-inner {
-  margin-inline-start: -18px;
+/* Arquivo não tem seta de abrir e fechar: o nome ocupa a coluna da seta das pastas irmãs */
+.tree-item-children .nav-file-title > .tree-item-inner {
+  margin-inline-start: -20px;
 }
 
 .tree-item-icon.collapse-icon {
