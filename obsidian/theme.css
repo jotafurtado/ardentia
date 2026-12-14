@@ -784,6 +784,18 @@ body:not(.ardentia-continuo) .mod-root .workspace-tab-container {
   box-shadow: var(--ardentia-sombra-ilha);
 }
 
+/* Abas empilhadas: cada folha desliza por cima da anterior, então precisa
+   de fundo próprio e de uma sombra na borda esquerda. Com a janela translúcida o
+   Obsidian zera o background-color com !important, então o fundo vai por imagem */
+.workspace-tabs.mod-stacked .workspace-tab-container > .workspace-leaf {
+  background-image: linear-gradient(var(--ardentia-nota), var(--ardentia-nota));
+  box-shadow: -8px 0 16px -8px rgba(var(--ardentia-sombra-rgb), 0.6);
+}
+
+.workspace-tabs.mod-stacked .workspace-tab-container > .workspace-leaf:first-child {
+  box-shadow: none;
+}
+
 /* Respiro entre ilhas vizinhas. Vai como padding do grupo para que a alça de
    redimensionar continue dentro dele, no vão. */
 body:not(.ardentia-continuo) .workspace-split.mod-vertical > :not(:last-child):not(hr) {
