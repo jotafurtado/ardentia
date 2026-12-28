@@ -1583,8 +1583,26 @@ body:not(.ardentia-continuo) .mod-left-split > .workspace-tabs:last-child > .wor
   padding-bottom: var(--size-4-3);
 }
 
-.workspace-leaf-content[data-type="calendar"] tbody tr:not(:has(.day:not(.adjacent-month))) {
-  display: none;
+/* O plugin desenha sempre seis semanas, e da quinta em diante o dia vizinho é do mês
+   seguinte. Fora do fluxo, ele não dá altura à linha: a que só tem dias vizinhos some,
+   e na que tem algum dia do mês ele continua à vista. */
+.workspace-leaf-content[data-type="calendar"] tbody tr:nth-child(n + 5) > td {
+  position: relative;
+  padding-block: 0;
+  overflow: hidden;
+}
+
+/* A margem repõe o respiro de 1px que a célula perdeu acima */
+.workspace-leaf-content[data-type="calendar"] tbody tr:nth-child(n + 5) .day {
+  margin-block: 1px;
+}
+
+.workspace-leaf-content[data-type="calendar"] tbody tr:nth-child(n + 5) :is(.adjacent-month, .week-num) {
+  position: absolute;
+  inset: 1px;
+  align-content: center;
+  height: auto;
+  margin: 0;
 }
 
 /* ==========================================================================
